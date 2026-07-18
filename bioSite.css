@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  background-color: #f7f1e8;
+  color: #1f2933;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  color: #24324a;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 2em;
+}
+
+h2 {
+  margin-top: 24px;
+  font-size: 1.5em;
+}
+
+h3 {
+  margin-top: 20px;
+  font-size: 1.25em;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+a {
+  color: #9e442b;
+}
+
+a:hover {
+  color: #24324a;
+}
+
+a:focus {
+  outline: 3px solid #9e442b;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 16px 0;
+}
+
+figcaption {
+  padding: 10px;
+  background-color: #24324a;
+  color: #ffffff;
+  font-size: 0.9em;
+}
+
+.site-header {
+  padding: 24px 16px 16px;
+  background-color: #24324a;
+  color: #ffffff;
+  text-align: center;
+  border-bottom: 6px solid #9e442b;
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.site-title {
+  margin-bottom: 2px;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+.site-tagline {
+  margin-bottom: 16px;
+  color: #f7f1e8;
+}
+
+.main-nav a {
+  display: inline-block;
+  margin: 4px;
+  padding: 8px 14px;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+  background-color: #ffffff;
+  color: #24324a;
+}
+
+.main-nav .active {
+  background-color: #9e442b;
+  border-color: #9e442b;
+}
+
+.page-content {
+  width: 90%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.hero {
+  margin-bottom: 32px;
+  padding: 28px;
+  background-color: #ffffff;
+  border-left: 8px solid #7a8f7b;
+}
+
+.hero h2 {
+  margin-top: 8px;
+}
+
+.story-card {
+  margin: 24px 0;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #7a8f7b;
+  border-top: 6px solid #9e442b;
+}
+
+.story-card h3 {
+  margin-top: 0;
+}
+
+.image-with-caption {
+  background-color: #f7f1e8;
+  border: 1px solid #7a8f7b;
+}
+
+.content-section {
+  margin: 24px 0;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #7a8f7b;
+}
+
+.content-section h2 {
+  margin-top: 0;
+}
+
+.portrait-figure {
+  max-width: 500px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.site-footer {
+  padding: 20px;
+  background-color: #24324a;
+  color: #ffffff;
+  text-align: center;
+  border-top: 6px solid #9e442b;
+}
+
+.site-footer p {
+  margin: 0;
+}
